@@ -34,12 +34,12 @@
            margin: 8px;
            position: relative;
            float: left;}
-.color-box2 { background-color: blue;
+.color-box2 { background-color: dark red;
             width: 20px;
            height: 40px;
            padding: 6px;
            position: absolute;}
-p { background-color: darkgray;
+p { background-color: Navy blue;
  color: white;
  padding: 4px;
  margin: 10px;
