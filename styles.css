@@ -1,4 +1,33 @@
-.color-box { background-color: red;
+.cat-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 30px;
+  padding: 20px;
+  border: 1px solid gray;
+  position: relative;
+  clear: both;
+}
+
+.cat-gallery img {
+  display: block;
+  object-fit: cover;
+}
+
+.cat-gallery img:nth-child(1) {
+  width: 180px;
+  height: 120px;
+}
+
+.cat-gallery img:nth-child(2) {
+  width: 260px;
+  height: 175px;
+}
+
+.cat-gallery img:nth-child(3) {
+  width: 140px;
+  height: 210px;
+}.color-box { background-color: red;
            width: 40px;
            height: 20px;
            border: 2px solid black;
