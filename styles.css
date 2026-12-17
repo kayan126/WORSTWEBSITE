@@ -1,45 +1,16 @@
-.cat-gallery {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  gap: 30px;
-  padding: 20px;
-  border: 1px solid gray;
-  position: relative;
-  clear: both;
-}
-
-.cat-gallery img {
-  display: block;
-  object-fit: cover;
-}
-
-.cat-gallery img:nth-child(1) {
-  width: 180px;
-  height: 120px;
-}
-
-.cat-gallery img:nth-child(2) {
-  width: 260px;
-  height: 175px;
-}
-
-.cat-gallery img:nth-child(3) {
-  width: 140px;
-  height: 210px;
-}.color-box { background-color: red;
+.color-box { background-color: red;
            width: 40px;
            height: 20px;
            border: 2px solid black;
            margin: 8px;
            position: relative;
            float: left;}
-.color-box2 { background-color: dark red;
+.color-box2 { background-color: blue;
             width: 20px;
            height: 40px;
            padding: 6px;
            position: absolute;}
-p { background-color: Navy blue;
+p { background-color: darkgray;
  color: white;
  padding: 4px;
  margin: 10px;
@@ -78,16 +49,16 @@ p { background-color: Navy blue;
 }
 
 .home-page {
-  background-color: red;
+  background-color: blue;
   min-height: 100vh;
 }
 
 .page-two {
-  background-color: Dark red;
+  background-color: red;
   min-height: 100vh;
 }
 
 .page-three {
-  background: navy blue;
+  background: linear-gradient(to right, white 50%, black 50%);
   min-height: 100vh;
 }
